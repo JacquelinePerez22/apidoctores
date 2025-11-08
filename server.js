@@ -2,9 +2,7 @@ const express = require('express');
 const mongoose = require('mongoose');
 const bodyParser = require('body-parser');
 const cors = require('cors');
-const dotenv = require("dotenv");
 
-dotenv.config(); 
 
 
 //Servidor http
@@ -36,4 +34,5 @@ app.use('/api/doctores', doctorRoutes);
 const port = process.env.PORT || 5000; 
 app.listen(port,() => {
     console.log(`Servidor ejecutandose en el puerto ${port}`);
+
 });
